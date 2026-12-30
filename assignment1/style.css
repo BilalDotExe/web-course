@@ -1,0 +1,204 @@
+/* Page background */
+body {
+    background-color: #eef3f8;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* Main container border */
+.container {
+    width: 800px;
+    margin: auto;
+    padding: 20px;
+    background-color: white;
+    border: 3px solid rgb(11, 49, 155);
+    border-radius: 10px;
+}
+
+/* Main heading background */
+h1 {
+    background-color: lightblue;
+}
+
+/* Grouped selector */
+h1, p, ul {
+    margin-bottom: 15px;
+    padding: 2px 10px;
+    border-radius: 9px;
+}
+
+/* Paragraph text */
+p {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Nested selector */
+div p {
+    color: #333333;
+}
+
+/* Link colours */
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    color: red;
+}
+
+/* Image border */
+.main-image {
+    border: 4px solid navy;
+    border-radius: 10px;
+}
+
+/* Navigation menu */
+.menu {
+    display: inline-flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0px;
+    margin-bottom: 5px;
+    
+}
+.menu a{
+    font-family: 'Calibri', Courier, monospace;
+    text-decoration: none;
+    border-radius: 14px;
+    padding: 8px;
+    background-color: #0495ce;
+    color: white;
+    
+}
+
+.menu a:hover {
+    color: red;
+}
+
+/* Pseudo-class: first-child */
+.menu li:first-child {
+    font-weight: bold;
+}
+
+/* Badge inside relative container */
+.box {
+    position: relative;
+    border: 1px solid gray;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: red;
+    color: white;
+    padding: 3px 8px;
+}
+
+/* Centering */
+.center-heading {
+    text-align: center;
+}
+
+.center-block {
+    width: 50%;
+    margin: 20px auto;
+    border: 1px solid gray;
+}
+
+/* Image gallery */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.gallery div {
+    text-align: center;
+}
+
+.gallery img {
+    display: block;
+    height: 160px;
+    object-fit: cover;
+    width: 240px;
+}
+
+/* Image hover effect */
+.gallery img:hover {
+    transform: scale(1.1);
+}
+
+/* Pseudo-class: nth-child */
+.gallery div:nth-child(even) {
+    background-color: #dddddd;
+}
+
+/* Back to Top button */
+.back-to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+}
+
+/* Error messages */
+.error {
+    color: red;
+}
+
+/* Registration form */
+.field {
+    margin-bottom: 12px;
+}
+
+.field label {
+    display: inline-block;
+    width: 150px;
+}
+
+input {
+    padding: 6px;
+    width: 220px;
+}
+
+button {
+    padding: 6px 14px;
+    background-color: navy;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+.error {
+    margin-left: 10px;
+}
+
+
+/* Success */
+#success{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 25px;
+    color: #27ca07;
+}
+
+/* To-do list */
+.todo-list {
+    list-style: none;
+    padding: 0;
+}
+
+.todo-list li {
+    display: flex;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #dddddd;
+}
+
+.todo-list span {
+    flex: 1;
+}
